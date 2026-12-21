@@ -7,17 +7,16 @@ A static marketing and legal website for **AxomQuest**, an Android competitive-e
 
 ## About the app
 
-**AxomQuest** is an Android app for competitive examination preparation. It features 100+ online mock tests, 3,000+ questions, 50+ study materials & PDF notes (12 free on free tier), and previous year question papers (PYQs) with authentic negative marking, section-wise score analytics, and instant English / Hindi / Assamese question translation during tests.
+**AxomQuest** is a **100% Ad-Free** Android app for competitive examination preparation featuring **116 timed mock tests**, **2,886 questions**, **8 Assam Special Mocks free with explanations**, **Daily 10** practice sets, and **19 official PYQ papers (2022–2025)** — ADRE 2022, ADRE 2024, Assam Police Constable & SI 2025 — with authentic +1 / −0.25 negative marking, smart review filters, shareable WhatsApp scorecards, and English / Assamese / Hindi question switching.
 
-- **Free Tier:** 30 full-length online mocks (Mocks 001–030) and Daily 10 practice are completely free (ad-supported).
-- **AxomQuest Pro:** An optional monthly auto-renewing subscription at ₹99/month (for India) through Google Play Billing unlocking 100+ total mocks, 50+ study material PDFs, and previous year question papers (PYQs) with an ad-free experience.
+- **Free Tier:** 38 free timed mocks (Mocks 001–030 + 8 Assam Special Mocks with explanations), Daily 10 practice, study streaks, badges, bookmarks & Mistakes review — all 100% Ad-Free.
+- **AxomQuest Pro:** Optional monthly auto-renewing subscription at ₹99/month (India) through Google Play Billing unlocking Mocks 031–108 (78 extra mocks) and all 19 PYQ papers (2022–2025) with in-app PDF reading.
 - **Historical Lifetime Rights:** Existing users with historical one-time purchases (`mission_khaki_one_time_pro`) retain full access to premium mocks without paying a subscription.
 
-> **Independent Developer Disclosure:** AxomQuest is an independent, privately developed app. The site clearly states that it is **not affiliated with, endorsed by, or connected to any government or defence organisation**.
+> **Independent Developer Disclosure:** AxomQuest is an independent, privately developed app. The site clearly states that it is **not affiliated with, endorsed by, or connected to any government or recruitment board**.
 
-## Google Play Compliance Notes
+## Assets
 
-- **Privacy Policy:** Points directly to `privacy.html`. Discloses Firebase Authentication, device-local study attempts (UID-scoped), Google Play Billing, Cloud Firestore online catalog delivery, planned Cloudflare Workers/D1 verification, and AdMob/UMP consent.
-- **Account Deletion:** Web deletion request URL points to `delete-account.html`. Explains in-app deletion, owner-operated email request pathway, cloud deletion versus local device data, and provides direct instructions to cancel Google Play subscriptions before deleting an account.
-- **Target Audience:** 18 and older (aligned with Google Play Console declarations).
-- **Non-Affiliation:** Independent app status is prominently displayed on the landing page and all legal documents.
+- `assets/img/axomquest-banner.webp` & `og-image.png` — Official Kaziranga Rhino feature banner (`1024×500`).
+- `assets/img/screen-*.webp` — Play Store app showcase screenshots (Home, Mocks, Ad-Free Quiz, Smart Review, Shareable Scorecard).
+- Custom mouse cursor animation has been completely removed for a clean, native browsing experience.
