@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/main.css?v=20261221b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -93,11 +93,11 @@
       </a>
 
       <nav class="nav-links" aria-label="Primary">
-        <a href="#banner">Showcase</a>
         <a href="#features">Features</a>
-        <a href="#screens">App Tour</a>
         <a href="#mocks">Exams</a>
         <a href="#pro">Pro</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
       </nav>
 
       <div class="nav-cta-wrap">
@@ -105,9 +105,7 @@
         <details class="site-menu">
           <summary aria-label="Open menu">Menu</summary>
           <div class="menu-panel">
-            <a href="#banner">Showcase</a>
             <a href="#features">Features</a>
-            <a href="#screens">App Tour</a>
             <a href="#mocks">Exams</a>
             <a href="#pro">Pro</a>
             <a href="privacy.html">Privacy Policy</a>
@@ -121,34 +119,35 @@
   </header>
 
   <main id="main">
-    <!-- ============ HERO ============ -->
+    <!-- ============ HERO (TOP BANNER + CLEAN COPY) ============ -->
     <section class="hero">
       <canvas id="field-canvas" aria-hidden="true"></canvas>
       <div class="hero-glow hero-glow--left" aria-hidden="true"></div>
       <div class="hero-glow hero-glow--right" aria-hidden="true"></div>
       <div class="hero-scrim" aria-hidden="true"></div>
 
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="hero-badge">
-            <span class="badge-dot" aria-hidden="true"></span>
-            100% AD-FREE • ASSAM POLICE &amp; ADRE 2026
+      <div class="container hero-stack">
+        <!-- Official AxomQuest Banner RIGHT AT THE TOP (clean, no caption/writing below) -->
+        <div class="hero-banner-card">
+          <div class="banner-media">
+            <img class="banner-img" src="assets/img/axomquest-banner.webp" alt="AxomQuest official banner — ADRE and Assam Police, 116 Timed Mocks, 2,886+ Questions, 19 PYQs, English Assamese Hindi, 100% Ad-Free" width="1024" height="500" loading="eager">
+            <div class="banner-shine" aria-hidden="true"></div>
           </div>
+        </div>
 
-          <h1 class="hero-title">
-            <span class="line"><span class="line-inner">The mock test that</span></span>
-            <span class="line"><span class="line-inner">tells you the <em class="accent">truth</em>.</span></span>
+        <div class="hero-copy-center">
+          <h1 class="hero-title hero-title--wide">
+            <span class="line"><span class="line-inner">The mock test that tells you the <em class="accent">truth</em>.</span></span>
           </h1>
 
-          <p class="hero-sub">
-            Prepare smarter with <strong>116 timed mock tests</strong>, <strong>2,886 questions</strong>,
-            <strong>Daily 10</strong> practice, and <strong>19 official PYQ papers (2022–2025)</strong> in
-            Assamese, English &amp; Hindi — built for <strong>ADRE Grade III &amp; IV</strong> and
-            <strong>Assam Police (SI &amp; Constable)</strong>. Start with <strong>38 free mocks</strong>
-            (including 8 Assam Special Mocks with explanations), <strong>100% Ad-Free</strong>.
+          <p class="hero-sub hero-sub--wide">
+            <strong>116 timed mock tests</strong>, <strong>2,886 questions</strong>, <strong>Daily 10</strong> practice,
+            and <strong>19 official PYQ papers (2022–2025)</strong> in Assamese, English &amp; Hindi — built for
+            <strong>ADRE Grade III &amp; IV</strong> and <strong>Assam Police (SI &amp; Constable)</strong>.
+            Start with <strong>38 free mocks</strong> (incl. 8 Assam Special Mocks with explanations), <strong>100% Ad-Free</strong>.
           </p>
 
-          <div class="hero-actions">
+          <div class="hero-actions hero-actions--center">
             <a class="btn btn-primary btn-lg" href="https://play.google.com/store/apps/details?id=com.rupjyoti.missionkhaki" rel="noopener">
               <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
                 <path d="M4 3.5v17c0 .61.66.99 1.18.68l14.6-8.5a.8.8 0 0 0 0-1.38L5.18 2.82A.8.8 0 0 0 4 3.5Z"/>
@@ -158,26 +157,11 @@
             <a class="btn btn-ghost btn-lg" href="#try">Try a Free Question</a>
           </div>
 
-          <div class="hero-trust-bar">
-            <span class="trust-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> 116 Timed Mocks</span>
-            <span class="trust-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> 38 Free Mocks</span>
-            <span class="trust-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> 100% Ad-Free</span>
-            <span class="trust-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> 19 PYQs (2022–2025)</span>
-            <span class="trust-pill"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> EN • অসমীয়া • हिन्दी</span>
-          </div>
-
-          <p class="hero-fineprint">
+          <p class="hero-fineprint hero-fineprint--center">
             Independent app — not affiliated with any government or recruitment board.
             <a href="#disclaimer">Read the full disclosure</a>
           </p>
         </div>
-
-        <figure class="hero-preview hero-float" aria-label="AxomQuest app home screen preview">
-          <div class="hero-phone-frame">
-            <img src="assets/img/screen-home.webp" alt="AxomQuest mobile app home screen showing study streak, ADRE Grade III and IV focus, Daily 10 goal ring, and key Assam facts" width="540" height="960" loading="eager">
-          </div>
-          <figcaption>Real AxomQuest screen — Daily 10, streak tracker &amp; 1-tap exam focus.</figcaption>
-        </figure>
 
         <div class="hero-stats" aria-label="App statistics">
           <div class="hero-rule" aria-hidden="true"></div>
@@ -200,26 +184,6 @@
             </div>
           </div>
         </div>
-
-        <div class="hero-scroll" aria-hidden="true">
-          <span>SCROLL</span><span class="cue-line"></span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ KAZIRANGA BANNER SHOWCASE ============ -->
-    <section class="banner-band" id="banner" aria-label="AxomQuest official banner">
-      <div class="container">
-        <figure class="banner-frame" data-reveal="rise">
-          <div class="banner-media">
-            <img class="banner-img" src="assets/img/axomquest-banner.webp" alt="AxomQuest official banner featuring Kaziranga one-horned rhinoceros, ADRE and Assam Police, 116 Timed Mocks, 2,886+ Questions, 19 PYQs, English Assamese Hindi, 100% Ad-Free" width="1024" height="500" loading="eager">
-            <div class="banner-shine" aria-hidden="true"></div>
-          </div>
-          <figcaption class="banner-meta">
-            <span class="banner-pill">অসমীয়া মক টেষ্ট • অসম আৰক্ষী • ADRE ২০২৬</span>
-            <span class="banner-sub">Clean, distraction-free mock tests &amp; PYQs built for Assam aspirants</span>
-          </figcaption>
-        </figure>
       </div>
     </section>
 
@@ -346,82 +310,16 @@
               <strong>19 PYQ papers (2022–2025)</strong> with Night/Sepia PDF mode.
             </p>
             <div class="mini-visual habit-chips" aria-hidden="true">
-              <span>🔥 Daily Streak</span>
-              <span>🎯 Goal Ring</span>
-              <span>🔔 IST Reminder</span>
-              <span>🌙 Dark Mode</span>
-              <span>📖 Night/Sepia PDF</span>
+              <span>Daily Streak</span>
+              <span>Goal Ring</span>
+              <span>IST Reminder</span>
+              <span>Dark Mode</span>
+              <span>Night/Sepia PDF</span>
               <span>A− / A+ Text</span>
-              <span>★ Bookmarks</span>
-              <span>🚫 0 Ads</span>
+              <span>Bookmarks</span>
+              <span>0 Ads</span>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ APP TOUR GALLERY ============ -->
-    <section class="section screens-section" id="screens">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="h2-wipe" data-reveal="wipe">
-            <span class="line"><span class="line-inner">Inside the new AxomQuest.</span></span>
-          </h2>
-          <p class="section-intro" data-reveal="fade" data-delay="0.15">
-            Tap any screenshot to inspect the clean, 100% Ad-Free interface built for fast daily practice.
-          </p>
-        </div>
-
-        <div class="screens-grid">
-          <figure class="screen-card" data-reveal="rise">
-            <button type="button" class="screen-btn" data-zoom="assets/img/screen-home.webp" data-caption="Home — 1-tap exam focus, streak tracker, Daily 10 goal ring &amp; key Assam facts">
-              <img src="assets/img/screen-home.webp" alt="AxomQuest Home screen" width="540" height="960" loading="lazy">
-            </button>
-            <figcaption>
-              <strong>Exam Focus Home</strong>
-              <span>Streaks, Daily 10 &amp; facts</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card" data-reveal="rise" data-delay="0.06">
-            <button type="button" class="screen-btn" data-zoom="assets/img/screen-mocks.webp" data-caption="Mocks — 8 Assam Special Mocks with explanations plus 108 timed practice sets">
-              <img src="assets/img/screen-mocks.webp" alt="AxomQuest Mock Tests screen" width="540" height="960" loading="lazy">
-            </button>
-            <figcaption>
-              <strong>116 Timed Mocks</strong>
-              <span>Filter by exam &amp; status</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card" data-reveal="rise" data-delay="0.12">
-            <button type="button" class="screen-btn" data-zoom="assets/img/screen-quiz.webp" data-caption="100% Ad-Free Quiz — Live timer, A− / A+ font size, bookmarking &amp; 3-language switch">
-              <img src="assets/img/screen-quiz.webp" alt="AxomQuest Live Quiz screen" width="540" height="960" loading="lazy">
-            </button>
-            <figcaption>
-              <strong>Ad-Free Live Quiz</strong>
-              <span>Timer, A+/A− &amp; 3 languages</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card" data-reveal="rise" data-delay="0.18">
-            <button type="button" class="screen-btn" data-zoom="assets/img/screen-review.webp" data-caption="Smart Review — Filter Wrong, Skipped &amp; Flagged questions with detailed explanations">
-              <img src="assets/img/screen-review.webp" alt="AxomQuest Review Answers screen" width="540" height="960" loading="lazy">
-            </button>
-            <figcaption>
-              <strong>Smart Review</strong>
-              <span>Explanations &amp; filters</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card" data-reveal="rise" data-delay="0.24">
-            <button type="button" class="screen-btn" data-zoom="assets/img/screen-scorecard.webp" data-caption="Shareable Scorecard — WhatsApp-ready result card with accuracy, speed &amp; streak">
-              <img src="assets/img/screen-scorecard.webp" alt="AxomQuest Branded Scorecard screen" width="540" height="960" loading="lazy">
-            </button>
-            <figcaption>
-              <strong>Share Scorecard</strong>
-              <span>Speed, accuracy &amp; streak</span>
-            </figcaption>
-          </figure>
         </div>
       </div>
     </section>
@@ -770,15 +668,6 @@
     </section>
   </main>
 
-  <!-- ============ SCREENSHOT LIGHTBOX ============ -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot preview" hidden>
-    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
-    <figure class="lightbox-figure">
-      <img id="lightbox-img" src="" alt="">
-      <figcaption id="lightbox-caption"></figcaption>
-    </figure>
-  </div>
-
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container footer-grid">
@@ -795,9 +684,7 @@
 
       <nav class="footer-col" aria-label="Site">
         <h3>Site</h3>
-        <a href="#banner">Showcase</a>
         <a href="#features">Features</a>
-        <a href="#screens">App Tour</a>
         <a href="#mocks">Exams</a>
         <a href="#pro">Pro</a>
       </nav>
@@ -832,6 +719,6 @@
   <!-- GSAP + ScrollTrigger (CDN, no build step). Page stays fully readable if these fail. -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=20261221b" defer></script>
 </body>
 </html>

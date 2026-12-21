@@ -62,7 +62,7 @@
     Array.prototype.forEach.call(document.querySelectorAll('.nav-links a[href^="#"]'), function (a) {
       spyLinks[a.getAttribute('href').slice(1)] = a;
     });
-    var spyTargets = ['banner', 'features', 'screens', 'mocks', 'pro']
+    var spyTargets = ['features', 'mocks', 'pro']
       .map(function (id) { return document.getElementById(id); })
       .concat([document.querySelector('.hero')])
       .filter(Boolean);
@@ -229,16 +229,14 @@
   /* ---------- orchestrated hero entrance (index only) ---------- */
   if (hasGsap && !reduceMotion && document.querySelector('.hero')) {
     var tl = window.gsap.timeline({ defaults: { ease: 'power3.out' } });
-    tl.fromTo('.nav-inner', { y: -14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.65, delay: 0.04 })
-      .fromTo('.hero-badge', { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.55 }, 0.16)
-      .fromTo('.hero-title .line-inner', { yPercent: 112 }, { yPercent: 0, duration: 0.95, ease: 'power4.out', stagger: 0.11 }, 0.25)
-      .fromTo('.hero-sub', { autoAlpha: 0, y: 18 }, { autoAlpha: 1, y: 0, duration: 0.65 }, 0.55)
-      .fromTo('.hero-actions', { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.55 }, 0.68)
-      .fromTo('.hero-trust-bar .trust-pill', { autoAlpha: 0, y: 10 }, { autoAlpha: 1, y: 0, duration: 0.45, stagger: 0.06 }, 0.78)
-      .fromTo('.hero-fineprint', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5 }, 0.95)
-      .fromTo('.hero-preview', { autoAlpha: 0, y: 28, scale: 0.96 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.85, ease: 'power3.out' }, 0.35)
-      .fromTo('.hero-rule', { scaleX: 0 }, { scaleX: 1, duration: 0.85, ease: 'power2.inOut', transformOrigin: 'left center' }, 0.78)
-      .fromTo('.hero-stats .stat', { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.55, stagger: 0.08 }, 0.85);
+    tl.fromTo('.nav-inner', { y: -14, autoAlpha: 0 }, { y: 0, autoAlpha: 1, duration: 0.6, delay: 0.04 })
+      .fromTo('.hero-banner-card', { autoAlpha: 0, y: 20, scale: 0.98 }, { autoAlpha: 1, y: 0, scale: 1, duration: 0.85, ease: 'power3.out' }, 0.1)
+      .fromTo('.hero-title .line-inner', { yPercent: 112 }, { yPercent: 0, duration: 0.85, ease: 'power4.out' }, 0.3)
+      .fromTo('.hero-sub', { autoAlpha: 0, y: 16 }, { autoAlpha: 1, y: 0, duration: 0.6 }, 0.45)
+      .fromTo('.hero-actions', { autoAlpha: 0, y: 12 }, { autoAlpha: 1, y: 0, duration: 0.5 }, 0.55)
+      .fromTo('.hero-fineprint', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.45 }, 0.68)
+      .fromTo('.hero-rule', { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: 'power2.inOut', transformOrigin: 'left center' }, 0.62)
+      .fromTo('.hero-stats .stat', { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.08 }, 0.68);
   }
 
   /* ---------- scroll-triggered reveals + banner parallax ---------- */
@@ -247,16 +245,15 @@
     var bannerImg = document.querySelector('.banner-img');
     if (bannerImg) {
       window.gsap.fromTo(bannerImg,
-        { scale: 1.08, yPercent: -3 },
+        { scale: 1.04 },
         {
           scale: 1,
-          yPercent: 3,
           ease: 'none',
           scrollTrigger: {
-            trigger: '.banner-frame',
-            start: 'top bottom',
+            trigger: '.hero-banner-card',
+            start: 'top top',
             end: 'bottom top',
-            scrub: 0.8
+            scrub: 0.7
           }
         }
       );

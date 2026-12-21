@@ -18,5 +18,4 @@ A static marketing and legal website for **AxomQuest**, an Android competitive-e
 ## Assets
 
 - `assets/img/axomquest-banner.webp` & `og-image.png` — Official Kaziranga Rhino feature banner (`1024×500`).
-- `assets/img/screen-*.webp` — Play Store app showcase screenshots (Home, Mocks, Ad-Free Quiz, Smart Review, Shareable Scorecard).
 - Custom mouse cursor animation has been completely removed for a clean, native browsing experience.
